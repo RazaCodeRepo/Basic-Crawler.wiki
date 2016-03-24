@@ -1,0 +1,2 @@
+This program takes as input the URL of a page containing a long list of websites. It then traverses this list and separtes the URLs belonging to YouTube. A sample run of the program can be found below:
+[![Basic Youtube Crawler](https://github.com/RazaCodeRepo/Basic-Crawler/blob/master/upload_thumbnail.jpeg)](https://youtu.be/NzKgX5zVmZ8 "YT Demo Video - Click To Watch!")
